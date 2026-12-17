@@ -1,0 +1,87 @@
+.navbar_main {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 10px;
+  background-color: #f8f9fa;
+  color: #212529;
+  flex-wrap: wrap;
+}
+
+.navbar_logo h1 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.navbar_items {
+  display: flex;
+  list-style: none;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar_items li a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.navbar_main.dark-mode {
+  background-color: #212529;
+  color: #f8f9fa;
+}
+
+.navbar_toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  font-size: 14px;
+}
+
+.navbar_toggle input {
+  appearance: none;
+  width: 30px;
+  height: 16px;
+  margin: 0;
+  border: 1px solid #adb5bd;
+  border-radius: 10px;
+  background: #dee2e6;
+  cursor: pointer;
+  position: relative;
+}
+
+.navbar_toggle input::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: 2px;
+  left: 2px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.15s ease;
+}
+
+.navbar_toggle input:checked {
+  border-color: #0d6efd;
+  background: #0d6efd;
+}
+
+.navbar_toggle input:checked::before {
+  transform: translateX(14px);
+}
+
+.navbar_toggle input:focus-visible {
+  outline: 2px solid #86b7fe;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .navbar_main {
+    gap: 16px;
+  }
+}

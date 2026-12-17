@@ -1,0 +1,123 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b18;
+  color: white;
+  font-family: 'Poppins', assans-serif;
+}
+
+.card {
+  max-width: 750px;
+  margin: 60px auto;
+  padding: 40px;
+  text-align: center;
+  background: #17172b;
+  border: 1px solid #393958;
+  border-radius: 25px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+}
+
+.profile {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #a78bfa;
+  margin-bottom: 20px;
+  box-shadow: 0 0 25px #8b5cf6;
+}
+
+h1 {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+h1 span {
+  color: #a78bfa;
+}
+
+.role {
+  color: #b8b8d0;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #a78bfa;
+  margin: 25px 0 15px;
+  font-size: 23px;
+}
+
+p {
+  color: #c7c7d9;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.skills span {
+  background: #292944;
+  color: #c4b5fd;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 1px solid #555078;
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  background: #8b5cf6;
+  color: white;
+  transform: translateY(-5px);
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.social a,
+.contact {
+  display: inline-block;
+  background: #6d4aff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social a:hover,
+.contact:hover {
+  background: #a78bfa;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 600px) {
+  .card {
+    margin: 20px auto;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .profile {
+    width: 140px;
+    height: 140px;
+  }
+}
